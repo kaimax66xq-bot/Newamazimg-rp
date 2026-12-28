@@ -1,2 +1,2 @@
-# Newamazimg-rp
+# NewAmazimg-RP
 official website of Newamazing rp
