@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+
+<html lang="ru">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#090510">
+
+<title>NewAmazing RP — Твоя новая жизнь</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+
+  --purple: #a83cff;
+
+  --light: #d29aff;
+
+  --bg: #090510;
+
+  --card: #171020;
+
+}
+
+* { box-sizing:border-box; margin:0; padding:0; }
+
+html { scroll-behavior:smooth; }
+
+body {
+
+  background:var(--bg);
+
+  color:white;
+
+  font-family:Montserrat,Arial,sans-serif;
+
+}
+
+a { color:inherit; text-decoration:none; }
+
+header {
+
+  position:sticky; top:0; z-index:10;
+
+  background:#100b19ee;
+
+  backdrop-filter:blur(15px);
+
+  border-bottom:1px solid #61218a;
+
+  padding:17px 5%;
+
+  display:flex; align-items:center;
+
+  justify-content:space-between; gap:20px;
+
+}
+
+.logo { font-size:22px; font-weight:900; }
+
+.logo span { color:var(--purple); }
+
+nav { display:flex; flex-wrap:wrap; gap:17px; }
+
+nav a { font-size:12px; color:#ddd; transition:.2s; }
+
+nav a:hover { color:var(--light); }
+
+.hero {
+
+  min-height:650px;
+
+  display:flex; align-items:center;
+
+  padding:80px 9%;
+
+  background:
+
+    linear-gradient(90deg,#090510ed 0%,#09051077 65%,#09051022),
+
+    url('cover.jpg') center/cover no-repeat;
+
+}
+
+.hero-content { max-width:650px; }
+
+.tag {
+
+  color:var(--light); letter-spacing:4px;
+
+  font-size:11px; font-weight:800;
+
+  margin-bottom:22px;
+
+}
+
+h1 { font-size:clamp(42px,8vw,82px); line-height:1.05; font-weight:900; }
+
+h1 span { color:var(--purple); }
+
+.hero h2 { margin:22px 0 12px; font-size:25px; }
+
+.hero p { color:#c9bfd2; margin-bottom:28px; }
+
+.btn {
+
+  display:inline-block; padding:15px 23px;
+
+  border:0; border-radius:6px;
+
+  background:linear-gradient(110deg,#7021ad,#bd48ff);
+
+  color:white; font-size:12px; font-weight:800;
+
+  cursor:pointer; transition:.25s;
+
+  box-shadow:0 0 22px #a83cff55;
+
+}
+
+.btn:hover { transform:translateY(-3px); box-shadow:0 0 30px #a83cff99; }
+
+section {
+
+  padding:85px 8%; text-align:center;
+
+  scroll-margin-top:85px;
+
+  border-bottom:1px solid #291635;
+
+}
+
+section h2 { font-size:34px; margin-bottom:18px; }
+
+.subtitle { color:#aaa; line-height:1.8; }
+
+.cards {
+
+  display:grid;
+
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+
+  gap:20px; margin-top:35px; text-align:left;
+
+}
+
+.card {
+
+  padding:28px; border-radius:12px;
+
+  background:linear-gradient(145deg,#21142c,#100b18);
+
+  border:1px solid #48245e;
+
+  transition:.25s;
+
+}
+
+.card:hover { transform:translateY(-5px); border-color:var(--purple); }
+
+.card h3 { color:var(--light); margin-bottom:14px; }
+
+.card p { color:#aaa; font-size:14px; line-height:1.8; margin-bottom:20px; }
+
+.card .btn { margin-top:5px; }
+
+input {
+
+  display:block; width:100%; margin:12px 0;
+
+  padding:14px; border-radius:6px;
+
+  background:#090610; border:1px solid #58306c;
+
+  color:white; outline:none;
+
+}
+
+input:focus { border-color:var(--purple); }
+
+.card form .btn { width:100%; }
+
+.download {
+
+  background:radial-gradient(ellipse,#35134b,#090510 70%);
+
+}
+
+footer {
+
+  padding:35px 15px; text-align:center;
+
+  background:#100b19; color:#999; line-height:2.2;
+
+}
+
+footer a { color:var(--light); margin:0 10px; }
+
+.notice { color:#c18bea; font-size:12px; margin-top:18px; }
+
+@media(max-width:750px) {
+
+  header { justify-content:center; }
+
+  nav { justify-content:center; }
+
+  .hero { min-height:540px; padding:60px 7%; }
+
+  section { padding:65px 6%; }
+
+  section h2 { font-size:27px; }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+  <a class="logo" href="#home">N <span>NewAmazing RP</span></a>
+
+  <nav>
+
+    <a href="#home">Главная</a>
+
+    <a href="#news">Новости</a>
+
+    <a href="#community">Сообщества</a>
+
+    <a href="#account">Аккаунт</a>
+
+    <a href="#forum">Форум</a>
+
+    <a href="#donate">Донат</a>
+
+    <a href="#download">Скачать</a>
+
+  </nav>
+
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+  <div class="hero-content">
+
+    <div class="tag">ОФИЦИАЛЬНЫЙ ИГРОВОЙ ПРОЕКТ</div>
+
+    <h1>NEWAMAZING <span>RP</span></h1>
+
+    <h2>Создай свою историю!</h2>
+
+    <p>Твой мир. Твои правила. Твоя новая жизнь.</p>
+
+    <a class="btn" href="#download">НАЧАТЬ ИГРАТЬ →</a>
+
+  </div>
+
+</section>
+
+<section id="news">
+
+  <div class="tag">БУДЬ В КУРСЕ</div>
+
+  <h2>Новости проекта</h2>
+
+  <p class="subtitle">Всё самое важное о NewAmazing RP.</p>
+
+  <div class="cards">
+
+    <article class="card">
+
+      <h3>Открытие проекта</h3>
+
+      <p>Следи за новостями. Скоро здесь появится информация об открытии.</p>
+
+    </article>
+
+    <article class="card">
+
+      <h3>Обновления</h3>
+
+      <p>Новые возможности, автомобили и интересные события.</p>
+
+    </article>
+
+    <article class="card">
+
+      <h3>События</h3>
+
+      <p>Будь частью жизни нашего игрового сообщества.</p>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section id="community">
+
+  <div class="tag">НАШЕ СООБЩЕСТВО</div>
+
+  <h2>Присоединяйся к нам</h2>
+
+  <p class="subtitle">Новости, общение и всё о жизни проекта.</p>
+
+  <div class="cards">
+
+    <article class="card">
+
+      <h3>✈ Telegram</h3>
+
+      <p>Официальный Telegram-канал NewAmazing RP.</p>
+
+      <a class="btn" href="https://t.me/NewAmazing_RP" target="_blank" rel="noopener">НАШ TELEGRAM</a>
+
+    </article>
+
+    <article class="card">
+
+      <h3>🎮 Discord</h3>
+
+      <p>Общайся с игроками и присоединяйся к сообществу.</p>
+
+      <a class="btn" href="https://discord.gg/zSQVX2xQz" target="_blank" rel="noopener">НАШ DISCORD</a>
+
+    </article>
+
+  </div>
+
+</section>
+
+<section id="account">
+
+  <div class="tag">АККАУНТ ИГРОКА</div>
+
+  <h2>Личный кабинет</h2>
+
+  <p class="subtitle">Регистрация и вход в аккаунт.</p>
+
+  <div class="cards">
+
+    <article class="card">
+
+      <h3>Регистрация</h3>
+
+      <form onsubmit="event.preventDefault(); alert('Демонстрационная форма. Настоящая регистрация появится после подключения сервера.');">
+
+        <input type="text" placeholder="Игровой никнейм" required>
+
+        <input type="email" placeholder="Электронная почта" required>
+
+        <input type="password" placeholder="Пароль" required>
+
+        <button class="btn" type="submit">СОЗДАТЬ АККАУНТ</button>
+
+      </form>
+
+    </article>
+
+    <article class="card">
+
+      <h3>Вход</h3>
+
+      <form onsubmit="event.preventDefault(); alert('Демонстрационная форма. Авторизация будет подключена позже.');">
+
+        <input type="email" placeholder="Электронная почта" required>
+
+        <input type="password" placeholder="Пароль" required>
+
+        <button class="btn" type="submit">ВОЙТИ</button>
+
+      </form>
+
+    </article>
+
+  </div>
+
+  <p class="notice">Регистрация и авторизация пока демонстрационные. Не вводи настоящие пароли.</p>
+
+</section>
+
+<section id="forum">
+
+  <div class="tag">ОБЩЕНИЕ И ИГРОКИ</div>
+
+  <h2>Форум проекта</h2>
+
+  <p class="subtitle">Обсуждай игру, делись идеями и общайся.</p>
+
+  <div class="cards">
+
+    <article class="card"><h3>Общий раздел</h3><p>Общение и обсуждение проекта.</p></article>
+
+    <article class="card"><h3>Жалобы</h3><p>Обращения игроков и жалобы.</p></article>
+
+    <article class="card"><h3>Предложения</h3><p>Предлагай идеи для развития сервера.</p></article>
+
+  </div>
+
+  <p class="notice">Форум пока готовится к открытию.</p>
+
+</section>
+
+<section id="donate">
+
+  <div class="tag">ПОДДЕРЖКА ПРОЕКТА</div>
+
+  <h2>Донат</h2>
+
+  <p class="subtitle">Поддержи развитие NewAmazing RP.</p>
+
+  <br>
+
+  <a class="btn" href="#" onclick="alert('Ссылка на донат скоро появится.');return false;">ПЕРЕЙТИ К ДОНАТУ</a>
+
+</section>
+
+<section class="download" id="download">
+
+  <div class="tag">ТВОЯ ИСТОРИЯ НАЧИНАЕТСЯ ЗДЕСЬ</div>
+
+  <h2>Готов начать играть?</h2>
+
+  <p class="subtitle">Скачивай игру и присоединяйся к NewAmazing RP.</p>
+
+  <br>
+
+  <a class="btn" href="#" onclick="alert('Ссылка на скачивание скоро появится.');return false;">СКАЧАТЬ ИГРУ</a>
+
+</section>
+
+</main>
+
+<footer>
+
+  <p>© 2026 NewAmazing RP. Все права защищены.</p>
+
+  <a href="https://t.me/NewAmazing_RP" target="_blank" rel="noopener">Telegram</a>
+
+  <a href="https://discord.gg/zSQVX2xQz" target="_blank" rel="noopener">Discord</a>
+
+</footer>
+
+</body>
+
+</html>
